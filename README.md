@@ -1,6 +1,6 @@
-# Aurora · Apple silicon & WebGPU
+# Aurora · 3D World & Game Engine
 
-Aurora is a real-time 3D engine and a visual world editor from KXNGDOM Studios. Sculpt a landscape, place buildings, give characters a job and step straight into your game.
+Aurora is a real-time 3D world builder and game engine from KXNGDOM Studios. Sculpt terrain, build a city, connect game logic visually and press **Play** to step inside. Create on an Apple silicon Mac or in a WebGPU browser, then export a playable game for the web.
 
 **[Download the Mac beta](https://github.com/preslife/aurora/releases/download/v0.2.4/Aurora-Beta-0.2.4-AppleSilicon.dmg)** · **[Open Web Studio](https://aurora-windward.vercel.app/try.html)** · [Explore the starter worlds](https://aurora-windward.vercel.app/) · [Release notes](https://github.com/preslife/aurora/releases/tag/v0.2.4)
 

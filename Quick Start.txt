@@ -1,0 +1,29 @@
+AURORA BETA 0.2.4
+Worlds, games and first-person walks for Apple silicon
+
+Install
+Use macOS 15 or later and allow at least 4 GB of free space. Drag Aurora
+Beta to Applications. Eject the disk image and open the app from Applications.
+The first launch copies three starter worlds into your own library.
+Use desktop Chrome with graphics acceleration for Studio.
+
+Start a world
+Open Studio and choose New. Pick a base, name your world and create it.
+Generate a landscape, sculpt the ground with Terrain and paint a forest
+with Plants. Place buildings or characters and press Play. Escape opens
+the game menu. Return to editing to make changes.
+
+Try the starters
+• Forest Glade and Chalk Gate open as first-person walks.
+• In The Lamps of Windward, speak to Elias by the fire, then relight the
+  island's five lamps. Use Space to skip the introduction.
+• Move with W, A, S and D, look with the mouse and use E to interact.
+• Choose Smoothest on older Macs. Richest adds traced lighting.
+
+Keep your work
+Studio keeps its library in ~/Library/Application Support/Aurora Beta.
+A browser-only project is stored separately. Back up your local projects
+before removing application data. Export a game from Studio to share it.
+
+https://aurora-windward.vercel.app
+https://github.com/preslife/aurora/issues

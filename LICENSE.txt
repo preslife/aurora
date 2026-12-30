@@ -1,0 +1,13 @@
+Aurora Beta 0.2.4 · KXNGDOM Studios
+© 2026 KXNGDOM Studios. All rights reserved.
+
+This public beta is provided for you to install, try, create worlds and
+export playable games using the tools in Aurora Studio. You can share the
+games you export with the runtime files Studio includes. Use assets you
+have permission to distribute.
+
+The Aurora engine and Studio remain proprietary. For copies of Aurora
+itself, direct people to https://github.com/preslife/aurora/releases.
+
+Bundled third-party components and assets retain their respective licences.
+See Credits.txt, the Python licence in the app and the included notices.

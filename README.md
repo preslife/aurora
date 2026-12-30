@@ -4,7 +4,11 @@ Aurora is a real-time 3D world builder and game engine from KXNGDOM Studios. Scu
 
 **[Download the Mac beta](https://github.com/preslife/aurora/releases/download/v0.2.4/Aurora-Beta-0.2.4-AppleSilicon.dmg)** · **[Open Web Studio](https://aurora-windward.vercel.app/try.html)** · [Explore the starter worlds](https://aurora-windward.vercel.app/) · [Release notes](https://github.com/preslife/aurora/releases/tag/v0.2.4)
 
-[![Forest Glade, captured in Aurora's native Mac player](media/forest-glade.png)](https://aurora-windward.vercel.app/#forest)
+[![Watch Worlds in Motion, the Aurora beta trailer. Chalk Gate changes from a wireframe into a sunlit stone arch.](media/worlds-in-motion.jpg)](https://aurora-windward.vercel.app/?trailer=1)
+
+**[▶ Watch the trailer · 56 seconds](https://aurora-windward.vercel.app/?trailer=1)** · [Download the 1080p video](https://github.com/preslife/aurora/releases/download/v0.2.4/Aurora-Worlds-in-Motion.mp4)
+
+Watch a castle rise on a wooded hill, see the streets of Addis Ababa become a taxi game and follow a quest from Aurora’s logic board into Windward. The film includes time-lapse builds, wireframe transitions and two additional projects, Bajaj and Knife Edge.
 
 ## Build your first world
 
@@ -28,6 +32,8 @@ The two libraries are independent. Clearing site data deletes browser projects. 
 Open the [signed and notarised disk image](https://github.com/preslife/aurora/releases/download/v0.2.4/Aurora-Beta-0.2.4-AppleSilicon.dmg) (726 MiB). Drag **Aurora Beta** into **Applications**, eject the disk image and open the app. Let the first launch finish creating the local library. Use desktop Chrome for Studio. [Quick start](Quick%20Start.txt) · [SHA-256](SHA256SUMS.txt)
 
 ## Explore
+
+[![Forest Glade, captured in Aurora's native Mac player](media/forest-glade.png)](https://aurora-windward.vercel.app/#forest)
 
 | [Chalk Gate](https://aurora-windward.vercel.app/#coast) | [The Lamps of Windward](https://aurora-windward.vercel.app/#windward) |
 |---|---|

@@ -1,10 +1,10 @@
-AURORA BETA 0.2.4
+AURORA BETA 0.3.0
 Worlds, games and first-person walks for Apple silicon
 
 Install
-Use macOS 15 or later and allow at least 4 GB of free space. Drag Aurora
+Quit the previous beta and close Studio before updating. Use macOS 15 or later and allow at least 6 GB of free space. Drag Aurora
 Beta to Applications. Eject the disk image and open the app from Applications.
-The first launch copies three starter worlds into your own library.
+The first launch copies four starter worlds into your own library.
 Use desktop Chrome with graphics acceleration for Studio.
 
 Start a world
@@ -14,11 +14,21 @@ with Plants. Place buildings or characters and press Play. Escape opens
 the game menu. Return to editing to make changes.
 
 Try the starters
+• In Twin Falls, open Terrain and choose Replay surge. Follow the water
+  into the side tunnel. Choose View beside tunnels 5 and 6 to compare
+  the two water levels. Press Play to wade or swim through them.
 • Forest Glade and Chalk Gate open as first-person walks.
 • In The Lamps of Windward, speak to Elias by the fire, then relight the
   island's five lamps. Use Space to skip the introduction.
 • Move with W, A, S and D, look with the mouse and use E to interact.
 • Choose Smoothest on older Macs. Richest adds traced lighting.
+
+Lighting and exports
+Aurora adapts Halflight 2.0 techniques for real-time lighting and weather.
+Choose Export to make a game. NSC16 is the default lossless web copy.
+Studio keeps the full game too. Keep the player and all its files together.
+Open Play.command on the Mac with Python 3 installed or serve the folder
+from an HTTPS site with .mjs as JavaScript and .wasm as application/wasm.
 
 Keep your work
 Studio keeps its library in ~/Library/Application Support/Aurora Beta.

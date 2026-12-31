@@ -2,13 +2,23 @@
 
 Aurora is a real-time 3D world builder and game engine from KXNGDOM Studios. Sculpt terrain, build a city, connect game logic visually and press **Play** to step inside. Create on an Apple silicon Mac or in a WebGPU browser, then export a playable game for the web.
 
-**[Download the Mac beta](https://github.com/preslife/aurora/releases/download/v0.2.4/Aurora-Beta-0.2.4-AppleSilicon.dmg)** · **[Open Web Studio](https://aurora-windward.vercel.app/try.html)** · [Explore the starter worlds](https://aurora-windward.vercel.app/) · [Release notes](https://github.com/preslife/aurora/releases/tag/v0.2.4)
+**[Download the Mac beta](https://github.com/preslife/aurora/releases/download/v0.3.0/Aurora-Beta-0.3.0-AppleSilicon.dmg)** · **[Open Web Studio](https://aurora-windward.vercel.app/try.html)** · [Explore the starter worlds](https://aurora-windward.vercel.app/) · [Release notes](https://github.com/preslife/aurora/releases/tag/v0.3.0)
 
 [![Watch Worlds in Motion, the Aurora beta trailer. Chalk Gate changes from a wireframe into a sunlit stone arch.](media/worlds-in-motion.jpg)](https://aurora-windward.vercel.app/?trailer=1)
 
 **[▶ Watch the trailer · 56 seconds](https://aurora-windward.vercel.app/?trailer=1)** · [Download the 1080p video](https://github.com/preslife/aurora/releases/download/v0.2.4/Aurora-Worlds-in-Motion.mp4)
 
 Watch a castle rise on a wooded hill, see the streets of Addis Ababa become a taxi game and follow a quest from Aurora’s logic board into Windward. The film includes time-lapse builds, wireframe transitions and two additional projects, Bajaj and Knife Edge.
+
+## Beta 0.3.0 · Twin Falls
+
+[![Sunlight on floodwater inside the Twin Falls tunnels](media/twin-falls.png)](https://aurora-windward.vercel.app/passage.html)
+
+[Open Twin Falls in Web Studio](https://aurora-windward.vercel.app/passage.html) or choose it in the Mac library. In **Terrain**, press **Replay surge**. Follow the water into the side passage, then switch between tunnels 5 and 6 to see the two pools at different heights.
+
+- **Carve rock.** Place arches, caves and bluffs. Cut intersecting tunnels through a hill or stack independent passages above each other. Set flood depth and surge speed, then play to wade or swim.
+- **Halflight rendering.** Aurora adapts techniques from Halflight 2.0 for real-time bounce lighting, reflections, ground mist and rain. Mac uses Metal and the browser uses WebGPU. The separate Halflight offline renderer is not bundled.
+- **NSC16 lossless web exports.** Studio selects NSC16 by default. It streams checked sections of geometry and textures and preserves your saved terrain and tunnel settings. The original export format is still available.
 
 ## Build your first world
 
@@ -18,18 +28,18 @@ Watch a castle rise on a wooded hill, see the streets of Addis Ababa become a ta
 4. Press **Play**. Use **WASD** to move, the mouse to look and **E** to interact. **Escape** opens the menu.
 5. Return to editing and use **Export** to package your game for a static HTTPS host.
 
-| | Mac beta 0.2.4 | Web Studio |
+| | Mac beta 0.3.0 | Web Studio |
 |---|---|---|
-| Getting started | Apple silicon, macOS 15 or newer, 4 GB free | Desktop Chrome or Edge with WebGPU and hardware acceleration |
+| Getting started | Apple silicon, macOS 15 or newer, 6 GB free | Desktop Chrome or Edge with WebGPU and hardware acceleration |
 | Playing | Native Metal player with Smoothest and Richest lighting modes | WebGPU player with Balanced and High Detail |
 | Building | Local Studio, project history, character workshop, model imports and 51 included movements | Blank land, six landscape presets, 119 built-in pieces, terrain and vegetation, game logic and game ZIP export |
 | Saving | Separate library in your user folder | Local to this site and browser profile |
 
-The two libraries are independent. Clearing site data deletes browser projects. Keep a copy of exported games before switching browsers.
+The two libraries are independent. To host a game, extract the entire ZIP on an HTTPS static site. Serve .mjs as JavaScript and .wasm as application/wasm. Keep the delivery and sections folders intact. Clearing site data deletes browser projects. Keep a copy of exported games before switching browsers.
 
 ## Install on Mac
 
-Open the [signed and notarised disk image](https://github.com/preslife/aurora/releases/download/v0.2.4/Aurora-Beta-0.2.4-AppleSilicon.dmg) (726 MiB). Drag **Aurora Beta** into **Applications**, eject the disk image and open the app. Let the first launch finish creating the local library. Use desktop Chrome for Studio. [Quick start](Quick%20Start.txt) · [SHA-256](SHA256SUMS.txt)
+Open the [signed and notarised disk image](https://github.com/preslife/aurora/releases/download/v0.3.0/Aurora-Beta-0.3.0-AppleSilicon.dmg). Quit the previous beta and close its Studio session before updating. Drag **Aurora Beta** into **Applications**, eject the disk image and open the app. Let the first launch finish creating the local library. Use desktop Chrome for Studio. [Quick start](Quick%20Start.txt) · [SHA-256](SHA256SUMS.txt)
 
 ## Explore
 

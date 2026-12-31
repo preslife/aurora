@@ -1,1 +1,1 @@
-26ff95a875dd394ecea5a91af3910ea65e373488e2290961f51f793ea786f2da  Aurora-Beta-0.2.4-AppleSilicon.dmg
+27bf9c10f1ba8d1947e070589f9712cd370c28184fc65aa0c563a2fbfa2da8d6  Aurora-Beta-0.3.0-AppleSilicon.dmg
